@@ -24,13 +24,16 @@
 <rect x="52" y="978" width="856" height="22" rx="6" fill="#21262D"/>
 <!-- GENERATED_LANGUAGE_START -->
 <g clip-path="url(#barclip)">
-<rect x="52.000" y="978" width="472.855" height="22" fill="#E34F26"/>
-<rect x="524.855" y="978" width="383.145" height="22" fill="#F4C542"/>
+<rect x="52.000" y="978" width="331.151" height="22" fill="#2F81F7"/>
+<rect x="383.151" y="978" width="289.927" height="22" fill="#E34F26"/>
+<rect x="673.078" y="978" width="234.922" height="22" fill="#F4C542"/>
 </g>
-<rect x="52" y="1020" width="13" height="13" rx="3" fill="#E34F26"/>
-<text x="75" y="1032" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="400">HTML 55.2%</text>
-<rect x="340" y="1020" width="13" height="13" rx="3" fill="#F4C542"/>
-<text x="363" y="1032" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="400">Python 44.8%</text>
+<rect x="52" y="1020" width="13" height="13" rx="3" fill="#2F81F7"/>
+<text x="75" y="1032" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="400">C 38.7%</text>
+<rect x="340" y="1020" width="13" height="13" rx="3" fill="#E34F26"/>
+<text x="363" y="1032" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="400">HTML 33.9%</text>
+<rect x="628" y="1020" width="13" height="13" rx="3" fill="#F4C542"/>
+<text x="651" y="1032" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="400">Python 27.4%</text>
 <!-- GENERATED_LANGUAGE_END -->
 <text x="52" y="1124" text-anchor="start" fill="#F0F6FC" font-size="24" font-family="Verdana,Arial,sans-serif" font-weight="700">GITHUB STATS</text>
 <line x1="52" y1="1142" x2="908" y2="1142" stroke="#30363D"/>
@@ -45,7 +48,7 @@
 <text x="504" y="1215" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="34" font-weight="700">0</text>
 <text x="504" y="1244" fill="#8B949E" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700">FORKS RECEIVED</text>
 <rect x="703" y="1165" width="204" height="106" rx="12" fill="#161B22" stroke="#30363D"/>
-<text x="721" y="1215" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="34" font-weight="700">2</text>
+<text x="721" y="1215" fill="#F0F6FC" font-family="Verdana,Arial,sans-serif" font-size="34" font-weight="700">3</text>
 <text x="721" y="1244" fill="#8B949E" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700">LANGUAGES USED</text>
 <!-- GENERATED_STATS_END -->
 <text x="480" y="1310" text-anchor="middle" fill="#8B949E" font-size="13" font-family="Verdana,Arial,sans-serif" font-weight="400">built slowly · always learning</text>
