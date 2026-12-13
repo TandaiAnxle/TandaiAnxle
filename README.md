@@ -1,9 +1,15 @@
 ## Languages
 
-![Language display](./languages.svg)
+![Language usage](./languages.svg)
 
-![Top languages](./top_languages.png)
+### Most used languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,html,python" alt="C, HTML and Python logos" />
+</p>
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TandaiAnxle&layout=compact&theme=transparent&hide_border=true)
 
 ## GitHub Stats
 
-![GitHub stats](./github_stats.png)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TandaiAnxle&show_icons=true&theme=transparent&hide_border=true)
